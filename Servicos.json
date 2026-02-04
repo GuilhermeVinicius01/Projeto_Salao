@@ -1,0 +1,52 @@
+{
+  "servicos": [
+    {
+      "id": 1,
+      "nome": "Escova",
+      "link": "https://th.bing.com/th/id/R.20fd15e2d6de18ce2fdf0e036ad3a1ec?rik=uhG0m4mTQhg3xw&pid=ImgRaw&r=0",
+      "descricao": "Escovação profissional para brilho.",
+      "tempo": "30 min",
+      "preco": 50.00
+    },
+    {
+      "id": 2,
+      "nome": "Selagem",
+      "link": "https://tse3.mm.bing.net/th/id/OIP.1WtazjcbfeNw-uoB1McXlwHaD2?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "Redução de volume e brilho intenso.",
+      "tempo": "90 min",
+      "preco": 150.00
+    },
+    {
+      "id": 3,
+      "nome": "Botox",
+      "link": "https://tse1.explicit.bing.net/th/id/OIP.TF7-69_6Gj9EuFsf8kvgVgHaE7?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "Reposição de massa e hidratação.",
+      "tempo": "60 min",
+      "preco": 120.00
+    },
+    {
+      "id": 4,
+      "nome": "Corte",
+      "link": "https://tse1.explicit.bing.net/th/id/OIP.WK7aftL_EO6DPFHzDplCwgHaHF?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "Corte moderno com finalização.",
+      "tempo": "45 min",
+      "preco": 60.00
+    },
+    {
+      "id": 5,
+      "nome": "Pintura",
+      "link": "https://tse2.mm.bing.net/th/id/OIP.w1Q0pdKj3_EB4qUjqjjTjgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "Coloração com produtos premium.",
+      "tempo": "120 min",
+      "preco": 100.00
+    },
+    {
+      "id": 6,
+      "nome": "Hidratação",
+      "link": "https://tse4.mm.bing.net/th/id/OIP.rXOWIN8NFFwPVtuJb3tTVAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "descricao": "Tratamento para fios ressecados.",
+      "tempo": "40 min",
+      "preco": 40.00
+    }
+  ]
+}
